@@ -1,0 +1,11 @@
+{
+    "display_name": "美化秒出",
+    "loading_order": -2000,
+    "requires": [],
+    "optional": [],
+    "js": "index.js",
+    "author": "upcjiangxiaoyi-art",
+    "version": "0.1.0",
+    "homePage": "https://github.com/upcjiangxiaoyi-art/theme-first",
+    "auto_update": true
+}
